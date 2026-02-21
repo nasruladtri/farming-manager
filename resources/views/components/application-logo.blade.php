@@ -1,0 +1,1 @@
+<img src="{{ asset('images/logo.png') }}" alt="Rendy Farm Logo" {{ $attributes->merge(['class' => 'block']) }}>
